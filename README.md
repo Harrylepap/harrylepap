@@ -1,21 +1,39 @@
 ### Salama eh, Laba diena, Hello ! 👋
 
-I'm Harrylepap, a passionate Product Manager dedicated to shaping the future of payments in Africa. My journey started as a developer, but I've since transitioned to the world of product management with a focus on creating innovative payment solutions.
+I'm **Harry**, a product-minded engineer working on **payments**: card issuing, 3-D Secure, digital wallets and the platforms behind them. I started as a developer, moved into product, and I still ship code every week: today mostly **Java 21 / Spring Boot**, test automation and developer tooling.
 
-🚀 Here's a bit about me:
+- 💳 Payments: card lifecycle, authorization flows, 3DS, Apple Pay / Google Pay tokenization
+- 🧪 Quality: non-regression nets, API and end-to-end testing, CI pipelines
+- 🌍 Building financial products for Africa and Europe, from Paris 🇫🇷 and Madagascar 🇲🇬
 
-- 💼 Product Manager with a Payment Systems Focus
-- 🌍 Bridging the Gap in African FinTech
-- 📊 Crafting Seamless Payment Experiences
+### 🌴 Featured: Leonidas - Neon Light
 
-🔧 What I do:
+A neon theme inspired by Miami nights, for the IDE **and** the terminal.
 
-- 🌟 Designing and developing cutting-edge payment systems.
-- 🚀 Exploring new frontiers in African FinTech.
-- 🌐 Bridging the gap between technology and financial inclusion.
+| Project | What it is | |
+|---|---|---|
+| [**leonidas-neon-light-theme**](https://github.com/Harrylepap/leonidas-neon-light-theme) | Dark theme + editor color scheme for JetBrains IDEs, built on Islands Dark | [![Marketplace](https://img.shields.io/jetbrains/plugin/v/35939?label=JetBrains%20Marketplace&color=FF2E88)](https://plugins.jetbrains.com/plugin/35939-leonidas--neon-light) [![Downloads](https://img.shields.io/jetbrains/plugin/d/35939?color=FCAF17)](https://plugins.jetbrains.com/plugin/35939-leonidas--neon-light) |
+| [**leonidas-neon-light-terminal**](https://github.com/Harrylepap/leonidas-neon-light-terminal) | Windows Terminal scheme with a neon glow shader, Starship prompt, eza, Claude Code status line | [![CI](https://github.com/Harrylepap/leonidas-neon-light-terminal/actions/workflows/ci.yml/badge.svg)](https://github.com/Harrylepap/leonidas-neon-light-terminal/actions/workflows/ci.yml) |
 
-🌱 As an advocate for financial empowerment and technological advancement in Africa, I'm passionate about creating solutions that make a positive impact on people's lives. While my coding days are behind me, I continue to collaborate with tech teams to bring transformative products to life.
+<a href="https://github.com/Harrylepap/leonidas-neon-light-terminal"><img src="https://raw.githubusercontent.com/Harrylepap/leonidas-neon-light-terminal/main/docs/screenshots/terminal.png" alt="Leonidas - Neon Light terminal" width="720"></a>
 
-📫 Feel free to connect with me on [LinkedIn](https://www.linkedin.com/in/bako-harry-rakotondratompo) to discuss exciting opportunities, share insights, or explore collaborations in the dynamic world of African payments.
+### 🧰 Stack
 
-Let's innovate and drive change together! 🌍💡
+![Java](https://img.shields.io/badge/Java-21-ED8B00?logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?logo=springboot&logoColor=white)
+![Maven / Gradle](https://img.shields.io/badge/Maven%20%2F%20Gradle-02303A?logo=gradle&logoColor=white)
+![SQL](https://img.shields.io/badge/MySQL%20%2F%20MariaDB%20%2F%20PostgreSQL-4169E1?logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?logo=kubernetes&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=githubactions&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+
+### 📚 Earlier work
+
+- [**Madagascar-Province-Region-Commune**](https://github.com/Harrylepap/Madagascar-Province-Region-Commune): provinces, regions and communes of Madagascar as open data
+- [**NaiveBayesClassifier**](https://github.com/Harrylepap/NaiveBayesClassifier) · [**python-mg**](https://github.com/Harrylepap/python-mg): machine learning and Python challenges for beginners (in French)
+- [**SYS1**](https://github.com/Harrylepap/SYS1) · [**DONNEE1**](https://github.com/Harrylepap/DONNEE1): ready-to-use Docker environments for teaching Linux and PostgreSQL
+
+### 📫 Contact
+
+Let's talk payments, product or developer experience on [LinkedIn](https://www.linkedin.com/in/bako-harry-rakotondratompo).
