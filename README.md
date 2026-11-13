@@ -35,6 +35,7 @@ How I run an engineering team: delivery, testing, decisions, incidents, migratio
 <a href="https://github.com/Harrylepap/engineering-playbook"><img src="https://raw.githubusercontent.com/Harrylepap/engineering-playbook/main/assets/banner.svg" alt="Engineering playbook" width="100%"></a>
 
 <a href="https://github.com/Harrylepap/engineering-playbook"><img src="https://img.shields.io/badge/read%20the%20playbook-FF2E88?style=flat-square&logo=bookstack&logoColor=white" alt="Read the playbook"></a>
+<a href="https://github.com/Harrylepap/engineering-playbook/wiki"><img src="https://img.shields.io/badge/wiki-in%20depth-28D9E8?style=flat-square&logo=github&logoColor=white&labelColor=111111" alt="Wiki"></a>
 <img src="https://img.shields.io/badge/10%20chapters%20%C2%B7%204%20templates-111111?style=flat-square" alt="10 chapters, 4 templates">
 <img src="https://img.shields.io/badge/in%20French-111111?style=flat-square" alt="In French">
 
