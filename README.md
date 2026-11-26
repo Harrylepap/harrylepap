@@ -45,6 +45,24 @@ How I run an engineering team: delivery, testing, decisions, incidents, migratio
 
 <div align="center">
 
+### 🇲🇬 Side project · Passeport Madagascar Paris
+
+A Telegram bot that tells Malagasy citizens in France when their passport is ready.<br>
+OCR on the embassy's image lists, serverless replies, four test levels, 0 € a month.
+
+<a href="https://github.com/Harrylepap/suivi-passeport-mg"><img src="https://raw.githubusercontent.com/Harrylepap/suivi-passeport-mg/main/assets/banniere.svg" alt="Passeport Madagascar Paris" width="100%"></a>
+
+<a href="https://github.com/Harrylepap/suivi-passeport-mg"><img src="https://img.shields.io/badge/see%20the%20engineering-007E3A?style=flat-square&logo=github&logoColor=white" alt="See the engineering"></a>
+<a href="https://t.me/passeport_paris_mg_bot"><img src="https://img.shields.io/badge/Telegram-@passeport__paris__mg__bot-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram bot"></a>
+<a href="https://github.com/Harrylepap/suivi-passeport-mg/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/Harrylepap/suivi-passeport-mg/ci.yml?branch=main&style=flat-square&label=ci&labelColor=111111" alt="CI"></a>
+<img src="https://img.shields.io/badge/Tesseract%20%C2%B7%20Cloudflare%20Workers%20%C2%B7%20Gherkin-111111?style=flat-square" alt="Tesseract, Cloudflare Workers, Gherkin">
+
+</div>
+
+<br>
+
+<div align="center">
+
 ### 🌴 Side project · Leonidas Neon Light
 
 Miami nights, for the IDE and the terminal.
